@@ -1,48 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5</title>
     <link rel="stylesheet" href="form.css">
 </head>
 <body>
+    <div class = "cons">
+        <div class="Log_card">
+            <h1>Ola!</h1>
+            <p class="tag">Please login to your account</p>
 
-    <div class="Header">
-        <h2>Task 4</h2>
-    </div>
-<form action="Submit" method="post">
+            <form>
+                <div class="inputs">
+                    <input type="email" id="email"  required placeholder=" ">
+                    <label for="email">Email address:</label>
+                </div>
 
-    <div class="Forms">
+                <div class="pass">
+                    <input type="password" id="password" required placeholder=" ">
+                    <label for="password">Password:</label>
+                </div>
 
-    <br><br>
-    <label for="FName"> First Name:</label>
-    <input type="text" id="FName" required> 
-    <br><br>
-    <label for="MName"> Middle Name:</label>
-    <input type="text" id="MName" required>
-    <br><br>
-    <label for="LName">Last Name:</label>
-    <input type="text" id="LName" required>
-    <br><br>
-    <label for="Email">Email Address: </label>
-    <input type="email" id="Email" required>
-    <br><br>
-    <label for="School">University:</label>
-    <select>
-        <option></option>
-        <option>University of Mindanao</option required>
-        <option>University of Southeastern Philippines</option required>
-        <option>Holy Cross of Davao</option required>
-    </select>
-    <br><br>
+                <div class="opts">
+                    <label>
+                        <input type="checkbox">
+                        Remember password
+                    </label>
+                    <a href="">Forgot password?</a>                
+                </div>
 
-    <h4>Gender:</h4>
-    <input type="radio" name="Gender">Male
-    <input type="radio" name="Gender">Female
-    <input type="radio" name="Gender">LGBTQ++
-    <br><br>
+                <button type="submit">Login</button>
 
-        <input type="submit" value="Submit" required>
-        
-    </form>
+                <p class="signup">
+                    Don’t have an account? <a href="reg.html">Sign up</a>
+                </p>
+            </form>
+        </div>
     </div>
 </body>
 </html>
